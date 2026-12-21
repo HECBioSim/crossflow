@@ -61,7 +61,7 @@ testing = [
 
 pre-commit = [
     "pre-commit==4.7.0",
-    "pylint==4.1.4"
+    "pylint==4.2.0"
 ]
 docs = [
     "sphinx",
